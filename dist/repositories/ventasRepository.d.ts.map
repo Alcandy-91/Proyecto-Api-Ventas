@@ -1,0 +1,1 @@
+{"version":3,"file":"ventasRepository.d.ts","sourceRoot":"","sources":["../../src/repositories/ventasRepository.ts"],"names":[],"mappings":"AAEA,MAAM,WAAW,UAAU;IACzB,SAAS,EAAE,MAAM,CAAC;IAClB,KAAK,EAAE,MAAM,CAAC;IACd,QAAQ,EAAE,GAAG,CAAC;CACf;AAED,wBAAsB,aAAa,CAAC,KAAK,EAAE,UAAU,gBAepD;AAED,wBAAsB,uBAAuB,CAAC,SAAS,EAAE,MAAM,gBAS9D"}
